@@ -1,6 +1,6 @@
 {
   "service": "google",
-  "updated_at": "2026-08-27",
+  "updated_at": "2026-10-24",
   "schema_version": "1",
   "entries": [
     {
@@ -275,7 +275,12 @@
     },
     {
       "type": "ip_range",
-      "value": "136.22.8.0/22",
+      "value": "136.22.8.0/21",
+      "action": "DIRECT"
+    },
+    {
+      "type": "ip_range",
+      "value": "136.22.16.0/20",
       "action": "DIRECT"
     },
     {
@@ -300,17 +305,7 @@
     },
     {
       "type": "ip_range",
-      "value": "136.23.39.0/24",
-      "action": "DIRECT"
-    },
-    {
-      "type": "ip_range",
-      "value": "136.23.48.0/20",
-      "action": "DIRECT"
-    },
-    {
-      "type": "ip_range",
-      "value": "136.23.64.0/18",
+      "value": "136.23.0.0/17",
       "action": "DIRECT"
     },
     {
@@ -385,6 +380,11 @@
     },
     {
       "type": "ip_range",
+      "value": "172.102.8.0/21",
+      "action": "DIRECT"
+    },
+    {
+      "type": "ip_range",
       "value": "172.110.32.0/21",
       "action": "DIRECT"
     },
@@ -441,6 +441,11 @@
     {
       "type": "ip_range",
       "value": "179.199.0.0/17",
+      "action": "DIRECT"
+    },
+    {
+      "type": "ip_range",
+      "value": "185.150.148.0/22",
       "action": "DIRECT"
     },
     {
@@ -631,6 +636,11 @@
     {
       "type": "ip_range",
       "value": "209.85.128.0/17",
+      "action": "DIRECT"
+    },
+    {
+      "type": "ip_range",
+      "value": "209.107.176.0/20",
       "action": "DIRECT"
     },
     {
