@@ -1,6 +1,6 @@
 {
   "service": "microsoft_teams",
-  "updated_at": "2026-10-11",
+  "updated_at": "2026-10-30",
   "schema_version": "1",
   "entries": [
     {
@@ -91,16 +91,6 @@
     {
       "type": "url",
       "value": "adl.windows.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "join.secure.skypeassets.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "mlccdnprod.azureedge.net",
       "action": "DIRECT"
     },
     {

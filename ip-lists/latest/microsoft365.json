@@ -1,6 +1,6 @@
 {
   "service": "microsoft365",
-  "updated_at": "2026-10-11",
+  "updated_at": "2026-10-30",
   "schema_version": "1",
   "entries": [
     {
@@ -310,16 +310,6 @@
     },
     {
       "type": "url",
-      "value": "join.secure.skypeassets.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "mlccdnprod.azureedge.net",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
       "value": "*.sharepoint.com",
       "action": "DIRECT"
     },
@@ -585,11 +575,6 @@
     },
     {
       "type": "url",
-      "value": "*.msidentity.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
       "value": "account.activedirectory.windowsazure.com",
       "action": "DIRECT"
     },
@@ -611,11 +596,6 @@
     {
       "type": "url",
       "value": "autologon.microsoftazuread-sso.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "becws.microsoftonline.com",
       "action": "DIRECT"
     },
     {
@@ -691,11 +671,6 @@
     {
       "type": "url",
       "value": "passwordreset.microsoftonline.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "provisioningapi.microsoftonline.com",
       "action": "DIRECT"
     },
     {
@@ -915,11 +890,6 @@
     },
     {
       "type": "url",
-      "value": "assets.onestore.ms",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
       "value": "auth.gfx.ms",
       "action": "DIRECT"
     },
@@ -950,17 +920,7 @@
     },
     {
       "type": "url",
-      "value": "prod.msocdn.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
       "value": "shellprod.msocdn.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "support.microsoft.com",
       "action": "DIRECT"
     },
     {
@@ -1280,11 +1240,6 @@
     },
     {
       "type": "url",
-      "value": "isrg.trustid.ocsp.identrust.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
       "value": "mscrl.microsoft.com",
       "action": "DIRECT"
     },
@@ -1296,11 +1251,6 @@
     {
       "type": "url",
       "value": "ocsp.globalsign.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "ocsp.msocsp.com",
       "action": "DIRECT"
     },
     {
