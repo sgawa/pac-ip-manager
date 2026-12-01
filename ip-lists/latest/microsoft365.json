@@ -1,6 +1,6 @@
 {
   "service": "microsoft365",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-01",
   "schema_version": "1",
   "entries": [
     {
@@ -31,11 +31,6 @@
     {
       "type": "ip_range",
       "value": "13.107.128.0/22",
-      "action": "DIRECT"
-    },
-    {
-      "type": "ip_range",
-      "value": "23.103.160.0/20",
       "action": "DIRECT"
     },
     {
@@ -75,7 +70,7 @@
     },
     {
       "type": "ip_range",
-      "value": "2603:1006::/40",
+      "value": "2603:1006::/36",
       "action": "DIRECT"
     },
     {
@@ -886,11 +881,6 @@
     {
       "type": "url",
       "value": "appsforoffice.microsoft.com",
-      "action": "DIRECT"
-    },
-    {
-      "type": "url",
-      "value": "auth.gfx.ms",
       "action": "DIRECT"
     },
     {
